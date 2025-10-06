@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu.unity
+    guid: c25dc1cfb714adf4ebf47be92c91abb1
+  - enabled: 1
+    path: Assets/Scenes/LoadingScene.unity
+    guid: af803626eb6c21249a378a3b498cfd48
+  - enabled: 1
+    path: Assets/Scenes/MainScene.unity
+    guid: 784448c6905a8fb438f6488fdf90d7d6
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 5f898d0b5b43d87448954e76fbb5c125,
+      type: 2}
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 5fe3c4c2a9488544abaf6bd1b1713336,
+      type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 5fe1184993f1e460f934e68a989b0762,
+      type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 51b13b41090dbda4887ff999a5b40ad7,
+      type: 2}
+    xr.sdk.mock-hmd.settings: {fileID: 11400000, guid: b37e65064f45f4fd6823321fb70ec038,
+      type: 2}
